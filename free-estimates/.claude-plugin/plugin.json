@@ -1,0 +1,33 @@
+{
+  "name": "free-estimates",
+  "displayName": "Free Estimates X Contractor Scale Up",
+  "version": "1.0.0",
+  "description": "Free Estimates X Contractor Scale Up: your pocket contractor. Rough estimates, takeoffs from plans and blueprints, branded contracts, change orders, proposals, invoices and lien waivers, from Titan Impact Group.",
+  "author": {
+    "name": "Titan Impact Group",
+    "email": "info@titanimpactgroup.com",
+    "url": "https://titanimpactgroup.com"
+  },
+  "homepage": "https://eli-10.com/free-estimates/",
+  "license": "LicenseRef-Proprietary",
+  "privacyPolicyUrl": "https://eli-10.com/privacy/",
+  "termsOfServiceUrl": "https://eli-10.com/terms/",
+  "keywords": [
+    "Free Estimates X Contractor Scale Up",
+    "Free Estimates",
+    "Contractor Scale Up",
+    "construction estimate",
+    "remodel estimate",
+    "material takeoff",
+    "contractor proposal",
+    "change order",
+    "draw schedule",
+    "Titan Impact Group",
+    "blueprint takeoff",
+    "construction contract",
+    "lien waiver",
+    "contractor branding"
+  ],
+  "mcpServers": "./.mcp.json",
+  "icon": "./assets/icon.png"
+}
