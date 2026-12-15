@@ -31,6 +31,5 @@
     "lien waiver",
     "contractor branding"
   ],
-  "mcpServers": "./.mcp.json",
   "icon": "./.claude-plugin/icon.png"
 }

@@ -45,9 +45,9 @@ Don't add terms to the statutory wording and don't suggest notarizing it.
 
 1. Confirm the document type and gather the facts above in one grouped question.
 2. Make sure the Brand Kit is set up (or note that placeholders will show).
-3. Call the tool. The dashboard shows the branded document with a Download button; the user prints to PDF to sign or send.
+3. Call the tool. The dashboard shows the branded document with a button to save it; the user prints to PDF to sign or send.
 4. Summarize what's in it, list anything missing or flagged, and offer edits.
 
 ## Deliverable
 
-Branded document in the dashboard (downloadable) → summary of key terms → missing items and warnings → review reminder.
+Branded document in the dashboard (ready to save) → summary of key terms → missing items and warnings → review reminder.
