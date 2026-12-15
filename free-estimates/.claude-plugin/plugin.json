@@ -29,5 +29,5 @@
     "contractor branding"
   ],
   "mcpServers": "./.mcp.json",
-  "icon": "./assets/icon.png"
+  "icon": "./.claude-plugin/icon.png"
 }
