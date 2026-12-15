@@ -24,6 +24,11 @@ Your pocket contractor for Claude: rough estimates, material takeoffs, scopes of
   - **Document Creator** (members): `create_letterhead`, `create_contract` (Arizona A.R.S. 32-1158 items built in), `create_change_order`, `create_proposal`, `create_invoice` (invoice or draw request), `create_lien_waiver` (Arizona statutory forms)
   - `open_brand_kit`, `save_brand_kit` (members): logo, colors, company and license details used on every document
   - `request_free_estimates_help` (when available): sends the user's request to the Contractor Scale Up team, only with their consent
+- **What the tools can send, change or delete (in plain words):**
+  - **Sends:** `request_free_estimates_help` sends the user's name, email, optional phone number and message to Titan Impact Group's CRM (HighLevel) so the Contractor Scale Up team can follow up. Claude asks the user first and it sends only with their consent. No other tool sends, emails, posts or publishes anything.
+  - **Deletes:** `delete_takeoff` permanently deletes one of the member's own saved takeoff projects, with all its versions, only when the user asks.
+  - **Changes saved data:** `save_takeoff` and `save_brand_kit` create or update the member's own saved takeoffs and Brand Kit.
+  - **Never:** no tool pays, moves money, signs, submits documents to anyone, or changes anyone's access. Documents are drafts the user downloads and sends themselves.
 - **Skills (13):** `documents`, `rough-estimate`, `damage-assessment`, `material-takeoff`, `scope-of-work`, `client-assessment`, `proposal`, `scheduling`, `budget`, `profitability`, `change-order`, `bid-leveling`, `draw-schedule`.
 
 ## Ground rules the skills follow

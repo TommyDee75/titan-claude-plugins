@@ -2,7 +2,7 @@
   "name": "free-estimates",
   "displayName": "Free Estimates X Contractor Scale Up",
   "version": "1.0.0",
-  "description": "Free Estimates X Contractor Scale Up: your pocket contractor. Rough estimates, takeoffs from plans and blueprints, branded contracts, change orders, proposals, invoices and lien waivers, from Titan Impact Group.",
+  "description": "Free Estimates X Contractor Scale Up: your pocket contractor. Rough estimates, takeoffs from plans and blueprints, branded contracts, change orders, proposals, invoices and lien waivers, from Titan Impact Group. Tools can send a help request to Titan Impact Group's CRM (with the user's consent) and delete a member's own saved takeoffs on request; nothing pays, signs or publishes.",
   "author": {
     "name": "Titan Impact Group",
     "email": "info@titanimpactgroup.com",
