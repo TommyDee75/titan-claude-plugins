@@ -6,7 +6,7 @@ Your pocket contractor for Claude: rough estimates, material takeoffs, scopes of
 | --- | --- |
 | Display name | Free Estimates X Contractor Scale Up |
 | Plugin id | `free-estimates` |
-| Version | 1.0.0 |
+| Version | 1.0.1 |
 | Publisher | Titan Impact Group |
 | How-to guide | https://eli-10.com/toolbox/ |
 | Support | info@titanimpactgroup.com |
