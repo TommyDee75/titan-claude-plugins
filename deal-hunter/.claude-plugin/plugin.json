@@ -1,0 +1,30 @@
+{
+  "name": "deal-hunter",
+  "displayName": "Deal Hunter X LandShark",
+  "version": "1.0.6",
+  "description": "Deal Hunter X LandShark: real estate underwriting calculators and deal skills from Titan Impact Group.",
+  "author": {
+    "name": "Titan Impact Group",
+    "email": "info@titanimpactgroup.com",
+    "url": "https://titanimpactgroup.com"
+  },
+  "homepage": "https://landshark-dealhunter.com/",
+  "license": "LicenseRef-Proprietary",
+  "privacyPolicyUrl": "https://www.eli-10.com/privacy/",
+  "termsOfServiceUrl": "https://www.eli-10.com/terms/",
+  "icon": "./assets/icon.png",
+  "keywords": [
+    "Deal Hunter X LandShark",
+    "Deal Hunter by LandShark",
+    "LandShark",
+    "real estate",
+    "underwriting",
+    "deal analysis",
+    "DSCR",
+    "cap rate",
+    "capital stack",
+    "due diligence",
+    "Titan Impact Group"
+  ],
+  "mcpServers": "./.mcp.json"
+}
