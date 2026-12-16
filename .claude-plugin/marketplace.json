@@ -1,0 +1,31 @@
+{
+  "name": "titan-impact-group",
+  "owner": {
+    "name": "Titan Impact Group",
+    "email": "info@titanimpactgroup.com"
+  },
+  "metadata": {
+    "description": "Claude plugins from Titan Impact Group.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "free-estimates",
+      "source": "./free-estimates",
+      "description": "Free Estimates X Contractor Scale Up: rough estimates, material takeoffs from plans and blueprints, and branded contractor documents.",
+      "version": "1.0.1",
+      "author": { "name": "Titan Impact Group", "email": "info@titanimpactgroup.com" },
+      "homepage": "https://eli-10.com/free-estimates/",
+      "category": "productivity"
+    },
+    {
+      "name": "deal-hunter",
+      "source": "./deal-hunter",
+      "description": "Deal Hunter X LandShark: real estate underwriting calculators and deal skills.",
+      "version": "1.0.6",
+      "author": { "name": "Titan Impact Group", "email": "info@titanimpactgroup.com" },
+      "homepage": "https://landshark-dealhunter.com/",
+      "category": "productivity"
+    }
+  ]
+}
