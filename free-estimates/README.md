@@ -6,7 +6,7 @@ Your pocket contractor for Claude: rough estimates, material takeoffs, scopes of
 | --- | --- |
 | Display name | Free Estimates X Contractor Scale Up |
 | Plugin id | `free-estimates` |
-| Version | 1.0.1 |
+| Version | 1.0.2 |
 | Publisher | Titan Impact Group |
 | How-to guide | https://eli-10.com/toolbox/ |
 | Support | info@titanimpactgroup.com |
@@ -48,9 +48,3 @@ Free: 5 Rough Estimates a month for anyone who signs in. Members: unlimited Roug
 Signing in gives Titan Impact Group your email (and name with Google), which is checked against membership records. Calculator inputs are used only to compute the answer and aren't stored. For the free monthly allowance, the server records only that an estimate was used and when. Members' Brand Kit (logo and company details) and saved takeoffs are stored privately for their account until they delete them. If you ask for help from the team, your name, email, optional phone and message go to Titan Impact Group's CRM. See the privacy policy for details.
 
 © 2026 Titan Impact Group. All rights reserved.
-
-## Install in Claude Code
-
-```
-/plugin install free-estimates --marketplace TommyDee75/titan-claude-plugins
-```
