@@ -32,9 +32,3 @@ Real estate underwriting calculators and deal skills from Titan Impact Group.
 
 - **Claude Code:** `claude --plugin-dir /path/to/deal-hunter`, then run `/mcp` to sign in to `deal-hunter-x-landshark`.
 - **Claude app:** upload `deal-hunter.plugin` (or the zip) where your organization allows custom plugins.
-
-## Install in Claude Code
-
-```
-/plugin install deal-hunter --marketplace TommyDee75/titan-claude-plugins
-```
