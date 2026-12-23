@@ -1,0 +1,33 @@
+{
+  "name": "due-diligence-ai",
+  "displayName": "Due Diligence AI",
+  "version": "2.0.0",
+  "description": "Due Diligence AI from Titan Impact Group: business due diligence in Claude. Scan companies and people in business roles against official U.S. sanctions, exclusion, SEC and NPI records, check resume or LinkedIn claims, check investment offers for warning signs, work out EBITDA and business value, and keep results in a private workspace. For business decisions only, not employment, tenant, credit or insurance decisions. Tools send only the names and details a user enters to public government sources; nothing pays, signs or publishes, and delete_case removes a saved case only when the user asks.",
+  "author": {
+    "name": "Titan Impact Group",
+    "email": "info@titanimpactgroup.com",
+    "url": "https://titanimpactgroup.com"
+  },
+  "homepage": "https://eli-10.com/due-diligence-ai/",
+  "documentationUrl": "https://eli-10.com/due-diligence-ai/",
+  "supportUrl": "https://eli-10.com/due-diligence-ai/",
+  "repository": "https://github.com/TommyDee75/titan-claude-plugins",
+  "license": "LicenseRef-Proprietary",
+  "privacyPolicyUrl": "https://eli-10.com/privacy/",
+  "termsOfServiceUrl": "https://eli-10.com/terms/",
+  "keywords": [
+    "Due Diligence AI",
+    "due diligence",
+    "business due diligence",
+    "company background check",
+    "vendor vetting",
+    "sanctions screening",
+    "SEC EDGAR",
+    "EBITDA",
+    "business valuation",
+    "acquisition underwriting",
+    "investment fraud check",
+    "Titan Impact Group"
+  ],
+  "icon": "./.claude-plugin/icon.png"
+}

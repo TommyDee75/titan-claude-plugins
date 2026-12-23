@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "due-diligence-ai": {
+      "type": "http",
+      "url": "https://mcp.titanimpactgroup.com/due-diligence-ai/mcp"
+    }
+  }
+}
