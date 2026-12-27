@@ -1,11 +1,11 @@
-# Business Underwriter
+# Due Diligence AI
 
 Business due diligence for Claude, from Titan Impact Group: check who you are about to do business with, test the numbers behind a business, and keep what you find in a private workspace.
 
 | | |
 | --- | --- |
-| Display name | Business Underwriter |
-| Plugin id | `business-underwriter` |
+| Display name | Due Diligence AI |
+| Plugin id | `due-diligence-ai` |
 | Version | 2.0.0 |
 | Publisher | Titan Impact Group |
 | How-to guide | https://eli-10.com/due-diligence-ai/ |
@@ -15,7 +15,7 @@ Business due diligence for Claude, from Titan Impact Group: check who you are ab
 
 ## What's inside
 
-- **Connector:** Business Underwriter uses Titan Impact Group's own Due Diligence AI connector, `due-diligence-ai` → `https://mcp.titanimpactgroup.com/due-diligence-ai/mcp` (Streamable HTTP). Sign-in is OAuth through Titan Impact Group with a one-time code sent to your email; there are no passwords. The server supports dynamic client registration, so no client ID is stored in this plugin.
+- **Connector:** `due-diligence-ai` → `https://mcp.titanimpactgroup.com/due-diligence-ai/mcp` (Streamable HTTP). Sign-in is OAuth through Titan Impact Group with a one-time code sent to your email; there are no passwords. The server supports dynamic client registration, so no client ID is stored in this plugin.
 - **Tools (9):**
   - `get_account_status`: signed-in email, plan, and free tool uses left this month
   - `run_diligence_scan`: checks a company, nonprofit, trust or a person in a business role against the Consolidated Screening List (sanctions), SAM.gov exclusions, the HHS-OIG exclusion list, SEC EDGAR filings and, for health care, the NPI Registry, and returns red, yellow and green flags with sources and dates
