@@ -12,7 +12,6 @@ Real estate underwriting calculators and deal skills from Titan Impact Group.
 | Support | info@titanimpactgroup.com |
 | Privacy policy | https://www.eli-10.com/privacy/ |
 | Terms of service | https://www.eli-10.com/terms/ |
-| Icon | `.claude-plugin/icon.png` (512 × 512) |
 
 ## What's inside
 
@@ -27,8 +26,3 @@ Real estate underwriting calculators and deal skills from Titan Impact Group.
 2. Math runs through the calculators, not by hand.
 3. Free users who hit a member-only calculator get a friendly explanation, a nudge to check `get_account_status`, and the link to join or upgrade at https://landshark-dealhunter.com/.
 4. Disclaimer: arithmetic on user-supplied numbers only; not investment, legal or tax advice.
-
-## Install for testing
-
-- **Claude Code:** `claude --plugin-dir /path/to/deal-hunter`, then run `/mcp` to sign in to `deal-hunter-x-landshark`.
-- **Claude app:** upload `deal-hunter-x-landshark.plugin` (or the zip) where your organization allows custom plugins.
