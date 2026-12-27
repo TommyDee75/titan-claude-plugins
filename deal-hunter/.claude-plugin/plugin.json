@@ -1,5 +1,5 @@
 {
-  "name": "deal-hunter",
+  "name": "deal-hunter-x-landshark",
   "displayName": "Deal Hunter X LandShark",
   "version": "1.0.6",
   "description": "Deal Hunter X LandShark: real estate underwriting calculators and deal skills from Titan Impact Group.",
@@ -12,7 +12,7 @@
   "license": "LicenseRef-Proprietary",
   "privacyPolicyUrl": "https://www.eli-10.com/privacy/",
   "termsOfServiceUrl": "https://www.eli-10.com/terms/",
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "keywords": [
     "Deal Hunter X LandShark",
     "Deal Hunter by LandShark",

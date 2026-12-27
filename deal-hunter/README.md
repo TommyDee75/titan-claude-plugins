@@ -5,14 +5,14 @@ Real estate underwriting calculators and deal skills from Titan Impact Group.
 | | |
 | --- | --- |
 | Display name | Deal Hunter X LandShark (also known as Deal Hunter by LandShark) |
-| Plugin id | `deal-hunter` |
+| Plugin id | `deal-hunter-x-landshark` |
 | Version | 1.0.6 |
 | Publisher | Titan Impact Group |
 | Membership / upgrade | https://landshark-dealhunter.com/ |
 | Support | info@titanimpactgroup.com |
 | Privacy policy | https://www.eli-10.com/privacy/ |
 | Terms of service | https://www.eli-10.com/terms/ |
-| Icon | `assets/icon.png` (512 × 512) |
+| Icon | `.claude-plugin/icon.png` (512 × 512) |
 
 ## What's inside
 
@@ -31,4 +31,4 @@ Real estate underwriting calculators and deal skills from Titan Impact Group.
 ## Install for testing
 
 - **Claude Code:** `claude --plugin-dir /path/to/deal-hunter`, then run `/mcp` to sign in to `deal-hunter-x-landshark`.
-- **Claude app:** upload `deal-hunter.plugin` (or the zip) where your organization allows custom plugins.
+- **Claude app:** upload `deal-hunter-x-landshark.plugin` (or the zip) where your organization allows custom plugins.
