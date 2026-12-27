@@ -5,7 +5,7 @@ Business due diligence for Claude, from Titan Impact Group: check who you are ab
 | | |
 | --- | --- |
 | Display name | Due Diligence AI |
-| Plugin id | `due-diligence-ai` |
+| Plugin id | `business-underwriter` |
 | Version | 2.0.0 |
 | Publisher | Titan Impact Group |
 | How-to guide | https://eli-10.com/due-diligence-ai/ |
