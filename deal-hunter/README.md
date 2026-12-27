@@ -6,7 +6,7 @@ Real estate underwriting calculators and deal skills from Titan Impact Group.
 | --- | --- |
 | Display name | Deal Hunter X LandShark (also known as Deal Hunter by LandShark) |
 | Plugin id | `deal-hunter-x-landshark` |
-| Version | 1.0.7 |
+| Version | 1.0.8 |
 | Publisher | Titan Impact Group |
 | Membership / upgrade | https://landshark-dealhunter.com/ |
 | Support | info@titanimpactgroup.com |
@@ -15,13 +15,21 @@ Real estate underwriting calculators and deal skills from Titan Impact Group.
 
 ## Promotion in results
 
-Deal Hunter adds Titan Impact Group's own promotion to some results. For free accounts only, it includes a link to become a paid Deal Hunter member (https://landshark-dealhunter.com/) in:
+Deal Hunter adds Titan Impact Group's own advertising to some results and answers.
+
+**Free accounts** see links to the paid Deal Hunter membership (https://landshark-dealhunter.com/) in:
 
 - the account status (`get_account_status`)
 - Run This Deal and Deep Dive results (`run_this_deal`, `deep_dive_this_deal`)
-- the message shown when a free account uses a member-only tool or has used its 5 free deals for the month
+- the message shown when a free account uses a member-only tool or has used its 5 free deals for the month, and Claude's explanation of that message
 
-When that happens, the skills may also point the user to the membership page. Members don't see these links. The `request_deal_hunter_help` tool contacts the LandShark team only when the user asks and agrees.
+**All accounts, including paid members,** may see:
+
+- one line about live Deal Hunter training at LandShark Mastermind (https://LandSharkMastermind.com), after a full deal report or when the user asks how to get better at analyzing deals
+- an invitation at the end of a deal report to get deal structuring, funding or execution support from Titan Impact Group and the LandShark Mastermind (https://LandSharkMastermind.com)
+- a suggestion to bring a strong deal to the LandShark Deal Room, and an "Ask LandShark to review" button on the deal report dashboard
+
+These are Titan Impact Group's own services, and some are paid. The `request_deal_hunter_help` tool contacts the LandShark team only when the user asks and agrees.
 
 ## What's inside
 

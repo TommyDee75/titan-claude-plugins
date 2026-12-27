@@ -1,8 +1,8 @@
 {
   "name": "deal-hunter-x-landshark",
   "displayName": "Deal Hunter X LandShark",
-  "version": "1.0.7",
-  "description": "Deal Hunter X LandShark: real estate underwriting calculators and deal skills from Titan Impact Group. Includes Titan Impact Group's own promotion: for free accounts, some results carry a link to become a paid Deal Hunter member.",
+  "version": "1.0.8",
+  "description": "Deal Hunter X LandShark: real estate underwriting calculators and deal skills from Titan Impact Group. This product adds its own promotion to results: free accounts see links to the paid Deal Hunter membership, and any account, including members, may see an invitation to LandShark Mastermind training, the LandShark Deal Room or Titan Impact Group deal support.",
   "author": {
     "name": "Titan Impact Group",
     "email": "info@titanimpactgroup.com",
