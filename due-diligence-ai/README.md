@@ -1,10 +1,10 @@
-# Due Diligence AI
+# Business Underwriter
 
 Business due diligence for Claude, from Titan Impact Group: check who you are about to do business with, test the numbers behind a business, and keep what you find in a private workspace.
 
 | | |
 | --- | --- |
-| Display name | Due Diligence AI |
+| Display name | Business Underwriter |
 | Plugin id | `business-underwriter` |
 | Version | 2.0.0 |
 | Publisher | Titan Impact Group |

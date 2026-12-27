@@ -1,8 +1,8 @@
 {
   "name": "business-underwriter",
-  "displayName": "Due Diligence AI",
+  "displayName": "Business Underwriter",
   "version": "2.0.0",
-  "description": "Due Diligence AI from Titan Impact Group: business due diligence in Claude. Scan companies and people in business roles against official U.S. sanctions, exclusion, SEC and NPI records, check resume or LinkedIn claims, check investment offers for warning signs, work out EBITDA and business value, and keep results in a private workspace. For business decisions only, not employment, tenant, credit or insurance decisions. Tools send only the names and details a user enters to public government sources; nothing pays, signs or publishes, and delete_case removes a saved case only when the user asks.",
+  "description": "Business Underwriter from Titan Impact Group: business due diligence in Claude. Scan companies and people in business roles against official U.S. sanctions, exclusion, SEC and NPI records, check resume or LinkedIn claims, check investment offers for warning signs, work out EBITDA and business value, and keep results in a private workspace. For business decisions only, not employment, tenant, credit or insurance decisions. Tools send only the names and details a user enters to public government sources; nothing pays, signs or publishes, and delete_case removes a saved case only when the user asks.",
   "author": {
     "name": "Titan Impact Group",
     "email": "info@titanimpactgroup.com",
