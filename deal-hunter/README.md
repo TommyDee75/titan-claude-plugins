@@ -16,7 +16,7 @@ Real estate underwriting calculators and deal skills from Titan Impact Group.
 
 ## What's inside
 
-- **Connector:** `deal-hunter-x-landshark` → `https://mcp.titanimpactgroup.com/deal-hunter/mcp` (Streamable HTTP). Sign-in is OAuth; the server advertises its authorization endpoints and supports dynamic client registration, so no client ID is stored in this plugin. You'll be asked to sign in the first time a tool is used.
+- **Connector:** `deal-hunter-x-landshark` → `https://mcp.titanimpactgroup.com/mcp` (Streamable HTTP). Sign-in is OAuth; the server advertises its authorization endpoints and supports dynamic client registration, so no client ID is stored in this plugin. You'll be asked to sign in the first time a tool is used.
 - **Tools:** account status, Run This Deal (free accounts: 5 deals a month; members unlimited), six calculators, deal report dashboard, Deep Dive area feasibility study, knowledge search, LandShark help requests, and saved deals for members. Several tools show dashboards in the chat (MCP Apps).
 - **Skills (11):** `instructions` (core rules + routing), `deal-analysis`, `strategy-underwriting`, `funding-capital`, `diligence-investigation`, `deal-hunting`, `negotiation-acquisition`, `land-development`, `deal-documents`, `portfolio-growth`, `transaction-execution`.
 - **Knowledge:** the Run This Deal framework, the Deep Dive framework and the Knowledge & Actions Master live on the server (`run_this_deal`, `deep_dive_this_deal`, `search_deal_hunter_knowledge`), not in the plugin.

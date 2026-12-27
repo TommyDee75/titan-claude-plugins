@@ -2,7 +2,7 @@
   "mcpServers": {
     "deal-hunter-x-landshark": {
       "type": "http",
-      "url": "https://mcp.titanimpactgroup.com/deal-hunter/mcp"
+      "url": "https://mcp.titanimpactgroup.com/mcp"
     }
   }
 }
