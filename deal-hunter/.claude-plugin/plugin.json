@@ -9,6 +9,9 @@
     "url": "https://titanimpactgroup.com"
   },
   "homepage": "https://landshark-dealhunter.com/",
+  "documentationUrl": "https://titanimpactgroup.com",
+  "supportUrl": "https://titanimpactgroup.com",
+  "repository": "https://github.com/TommyDee75/titan-claude-plugins",
   "license": "LicenseRef-Proprietary",
   "privacyPolicyUrl": "https://www.eli-10.com/privacy/",
   "termsOfServiceUrl": "https://www.eli-10.com/terms/",
