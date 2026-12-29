@@ -1,0 +1,31 @@
+{
+  "name": "contractor-scale-up-bootcamp",
+  "displayName": "Contractor Scale Up Boot Camp",
+  "version": "1.0.0",
+  "description": "Contractor Scale Up Boot Camp: a 90-day accountability program for contractors from Titan Impact Group. 12 coaching skills plus tools for a private workspace, daily tasks and check-ins, KPIs, reminders and an exit report. Saves only with the user's agreement; the exit report goes to Titan Impact Group only if the user agrees.",
+  "author": {
+    "name": "Titan Impact Group",
+    "email": "info@titanimpactgroup.com",
+    "url": "https://titanimpactgroup.com"
+  },
+  "homepage": "https://eli-10.com/contractor-scale-up-bootcamp/",
+  "documentationUrl": "https://eli-10.com/contractor-scale-up-bootcamp/",
+  "supportUrl": "https://eli-10.com/contractor-scale-up-bootcamp/",
+  "repository": "https://github.com/TommyDee75/titan-claude-plugins",
+  "license": "LicenseRef-Proprietary",
+  "privacyPolicyUrl": "https://eli-10.com/privacy/",
+  "termsOfServiceUrl": "https://eli-10.com/terms/",
+  "keywords": [
+    "Contractor Scale Up Boot Camp",
+    "Contractor Scale Up",
+    "contractor coaching",
+    "accountability",
+    "contractor marketing",
+    "profit margin",
+    "time management",
+    "SWOT",
+    "KPI tracking",
+    "Titan Impact Group"
+  ],
+  "icon": "./.claude-plugin/icon.png"
+}

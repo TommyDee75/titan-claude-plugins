@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "contractor-scale-up-bootcamp": {
+      "type": "http",
+      "url": "https://mcp.titanimpactgroup.com/contractor-scale-up-bootcamp/mcp"
+    }
+  }
+}
